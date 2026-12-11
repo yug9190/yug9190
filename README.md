@@ -66,6 +66,8 @@ I work on:
 - Data Modeling  
 
 **Machine Learning (Basics)**
+<img width="508" height="294" alt="image" src="https://github.com/user-attachments/assets/b538c229-2a5c-4a43-a18e-1527583d421b" />
+
 - Regression  
 - Classification  
 
